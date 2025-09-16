@@ -1,0 +1,7 @@
+{
+  "window.restoreWindows": "all",
+  "workbench.startupEditor": "none",
+  "files.hotExit": "onExitAndWindowClose",
+  "chatgpt.openOnStartup": true
+}
+

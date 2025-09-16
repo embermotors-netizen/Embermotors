@@ -1,0 +1,21 @@
+{
+  "name": "my-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Worker (TypeScript) with health/admin endpoints and VS Code tasks",
+  "type": "module",
+  "scripts": {
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy",
+    "cf:tail": "wrangler tail",
+    "cf:whoami": "wrangler whoami",
+    "format": "node -e \"console.log('No formatter configured')\"",
+    "lint": "node -e \"console.log('No linter configured')\"",
+    "test": "node -e \"console.log('No tests yet')\"",
+    "chat:backup": "node scripts/backup-chat.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+

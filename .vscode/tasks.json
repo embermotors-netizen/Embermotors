@@ -1,0 +1,102 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cf:dev",
+      "type": "shell",
+      "command": "npm run cf:dev",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "kv:setup:FD_CONFIG",
+      "type": "shell",
+      "command": "node scripts/setup-kv.mjs FD_CONFIG my-worker-FD_CONFIG",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "kv:setup:FD_LOGS",
+      "type": "shell",
+      "command": "node scripts/setup-kv.mjs FD_LOGS my-worker-FD_LOGS",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "kv:setup:all",
+      "type": "shell",
+      "command": "node scripts/setup-kv.mjs FD_CONFIG my-worker-FD_CONFIG && node scripts/setup-kv.mjs FD_LOGS my-worker-FD_LOGS",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "cf:deploy",
+      "type": "shell",
+      "command": "npm run cf:deploy",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "cf:tail",
+      "type": "shell",
+      "command": "npm run cf:tail",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "cf:whoami",
+      "type": "shell",
+      "command": "npm run cf:whoami",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "secrets:set:ADMIN_BASIC_USER",
+      "type": "shell",
+      "command": "bash -lc 'if [ -z \"$ADMIN_BASIC_USER\" ]; then echo \"Set ADMIN_BASIC_USER env var first\"; exit 1; fi; printf \"%s\" \"$ADMIN_BASIC_USER\" | wrangler secret put ADMIN_BASIC_USER'",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "secrets:set:ADMIN_BASIC_PASS",
+      "type": "shell",
+      "command": "bash -lc 'if [ -z \"$ADMIN_BASIC_PASS\" ]; then echo \"Set ADMIN_BASIC_PASS env var first\"; exit 1; fi; printf \"%s\" \"$ADMIN_BASIC_PASS\" | wrangler secret put ADMIN_BASIC_PASS'",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "chat:backup",
+      "type": "shell",
+      "command": "npm run chat:backup",
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    },
+    {
+      "label": "lint",
+      "type": "shell",
+      "command": "npm run lint",
+      "group": "test",
+      "presentation": { "reveal": "never" },
+      "problemMatcher": []
+    },
+    {
+      "label": "format",
+      "type": "shell",
+      "command": "npm run format",
+      "presentation": { "reveal": "never" },
+      "problemMatcher": []
+    },
+    {
+      "label": "test",
+      "type": "shell",
+      "command": "npm run test",
+      "group": "test",
+      "presentation": { "reveal": "never" },
+      "problemMatcher": []
+    }
+  ]
+}

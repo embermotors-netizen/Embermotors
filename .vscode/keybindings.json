@@ -1,0 +1,15 @@
+[
+  {
+    "key": "cmd+shift+d",
+    "command": "workbench.action.tasks.runTask",
+    "args": "cf:dev",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "cmd+shift+u",
+    "command": "workbench.action.tasks.runTask",
+    "args": "cf:deploy",
+    "when": "editorTextFocus"
+  }
+]
+

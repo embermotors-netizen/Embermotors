@@ -1,0 +1,25 @@
+name = "my-worker"
+main = "src/index.ts"
+compatibility_date = "2025-09-14"
+
+[observability]
+enabled = true
+
+[vars]
+VERSION = "0.1.0"
+AUTH_MODE = "basic"
+REALTIME_BASE_URL = "wss://echo.websocket.events"
+
+[[kv_namespaces]]
+binding = "FD_CONFIG"
+# Replace with your KV namespace id from Cloudflare dashboard (KV > Namespaces)
+id = "REPLACE_ME_FD_CONFIG"
+
+[[kv_namespaces]]
+binding = "FD_LOGS"
+# Replace with your KV namespace id from Cloudflare dashboard
+id = "REPLACE_ME_FD_LOGS"
+
+# If you want to route to a zone, set these after confirmation:
+# route = ""
+# zone_name = ""

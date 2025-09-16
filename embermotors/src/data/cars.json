@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "ferrari-sf90-stradale-2021-red",
+    "model": "Ferrari SF90 Stradale",
+    "price": 489000,
+    "currency": "EUR",
+    "year": 2021,
+    "mileage": "6,900 km",
+    "location": "Munich, DE",
+    "verified": true,
+    "gallery": [
+      "https://images.unsplash.com/photo-1695651039861-9fd1f5007048?q=80&w=1400&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?q=80&w=1400&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1621135802920-133df287f89f?q=80&w=1400&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1400&auto=format&fit=crop"
+    ],
+    "tags": ["V8 Hybrid", "AWD", "Carbon Pack"],
+    "specs": {
+      "Engine": "4.0L V8 + Hybrid",
+      "Power": "986 hp",
+      "Drivetrain": "AWD",
+      "Transmission": "8-speed DCT",
+      "Color": "Rosso Corsa",
+      "Interior": "Nero",
+      "Owners": "1",
+      "VIN": "ZFFxx1234567890xx"
+    },
+    "highlights": [
+      "One-owner with full Ferrari service history",
+      "Paint-metered; panels within OEM range",
+      "Recent service at Ferrari Zentrum Muenchen"
+    ],
+    "condition": [
+      "No warning lights; hybrid system tested",
+      "Brake wear within tolerance; discs inspected",
+      "Tyres 6 mm avg; DOT 2023"
+    ],
+    "history": [
+      "2021-06: First registration (DE)",
+      "2022-10: Annual service at 4,200 km",
+      "2024-12: Hybrid system check passed"
+    ],
+    "documents": [
+      { "label": "Service booklet (PDF)", "href": "#" },
+      { "label": "Inspection report (PDF)", "href": "#" }
+    ]
+  }
+]
